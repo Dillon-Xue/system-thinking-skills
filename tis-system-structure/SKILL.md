@@ -1,7 +1,20 @@
 ---
 name: tis-system-structure
+slug: tis-system-structure
+version: 1.0.0
+displayName: 系统结构识别与建模
 description: 面对一个复杂的组织、市场、生态或社会局面，想知道它算不算一个系统、由什么构成、怎么结构化、从哪改最有效、怎么画出来分析、怎么给模型划边界时用它。做陷阱诊断或找杠杆点前，先用它看清结构。纯线性因果链、只问一次性突发事件或一对一人际互动时不要用。
+summary: 判断复杂局面是否构成一个系统、由什么构成、怎么结构化与划界——系统思考的入口技能。
+tags:
+  - 系统思考
+  - systems-thinking
+  - 决策分析
+  - 方法论
+  - 建模
+homepage: https://github.com/Dillon-Xue/system-thinking-skills
+license: MIT
 ---
+
 
 # 系统结构识别与建模
 

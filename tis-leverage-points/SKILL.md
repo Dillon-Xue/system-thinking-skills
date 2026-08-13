@@ -1,7 +1,20 @@
 ---
 name: tis-leverage-points
+slug: tis-leverage-points
+version: 1.0.0
+displayName: 杠杆点干预优先级
 description: 看清问题出哪后，决定从哪下手干预最有效最省力、避开只在补贴税率标准上花力气时用。先用 tis-system-structure 看结构、tis-system-traps 看陷阱，再排优先级。纯线性因果、一次性事件、没看结构就找杠杆时不用。
+summary: 用 12 级杠杆点给干预动作排优先级，避开只调参数这类最弱干预。
+tags:
+  - 系统思考
+  - systems-thinking
+  - 杠杆点
+  - 干预
+  - 优先级
+homepage: https://github.com/Dillon-Xue/system-thinking-skills
+license: MIT
 ---
+
 
 # 杠杆点干预优先级
 

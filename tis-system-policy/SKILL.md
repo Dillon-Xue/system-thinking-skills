@@ -1,7 +1,20 @@
 ---
 name: tis-system-policy
+slug: tis-system-policy
+version: 1.0.0
+displayName: 动态系统政策设计
 description: 为组织、城市、政策或平台设计治理规则或政策时，怕静态政策管不住动态系统、决策者听不到自己政策的后果、低估反应延迟，用本技能。先以 tis-system-structure 看结构、tis-leverage-points 定干预点，本技能专管把干预设计成可持续、能自我修正的规则。纯线性因果或只问一次性事件时不用。
+summary: 把干预设计成可持续、能自我修正的治理规则与政策：有限理性重构、元反馈、责任内化、延迟估算。
+tags:
+  - 系统思考
+  - systems-thinking
+  - 政策设计
+  - 治理
+  - 规则
+homepage: https://github.com/Dillon-Xue/system-thinking-skills
+license: MIT
 ---
+
 
 # 动态系统政策设计
 

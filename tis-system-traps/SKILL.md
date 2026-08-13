@@ -1,7 +1,20 @@
 ---
 name: tis-system-traps
+slug: tis-system-traps
+version: 1.0.0
+displayName: 系统陷阱识别与对策
 description: 政策使劲没用、系统反复掉同一种失败、考核让行为跑偏、补贴养依赖、价格军备升级时用。先用 tis-system-structure 看清结构，识陷阱用本技能，选点用 tis-leverage-points。纯线性因果或只问一次性事件时不用。
+summary: 识别政策阻力、目标侵蚀、竞争升级、赢家通吃、转嫁负担、规避规则、错设目标等系统陷阱并给对策。
+tags:
+  - 系统思考
+  - systems-thinking
+  - 系统陷阱
+  - 决策分析
+  - 对策
+homepage: https://github.com/Dillon-Xue/system-thinking-skills
+license: MIT
 ---
+
 
 # 系统陷阱识别与对策
 

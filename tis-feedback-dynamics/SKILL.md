@@ -1,7 +1,20 @@
 ---
 name: tis-feedback-dynamics
+slug: tis-feedback-dynamics
+version: 1.0.0
+displayName: 反馈回路与动态行为诊断
 description: 当你看到系统反直觉地反复失灵——越调控越糟、先猛涨后崩、来回震荡、政策总慢半拍——本技能帮你看清背后的因果循环结构、预判走向。纯线性因果链或只问一次性事件时不用。诊断结构后，陷阱识别用 tis-system-traps、选干预点用 tis-leverage-points。
+summary: 诊断越调越糟、猛涨后崩、来回振荡等反直觉行为背后的因果循环结构，预判走向。
+tags:
+  - 系统思考
+  - systems-thinking
+  - 反馈回路
+  - 动态分析
+  - 预测
+homepage: https://github.com/Dillon-Xue/system-thinking-skills
+license: MIT
 ---
+
 
 # 反馈回路与动态行为诊断
 
